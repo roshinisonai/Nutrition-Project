@@ -1,0 +1,30 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "NutriAgent API",
+    "version": "0.1.0",
+    "description": "OpenAPI definition for the NutriAgent Phase 0 scaffold."
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": {
+            "description": "Returns the current API health status",
+            "content": {
+              "application/json": {
+                "example": {
+                  "status": "ok",
+                  "service": "nutriagent-api",
+                  "timestamp": "2026-10-06T00:00:00.000Z",
+                  "uptime": 42.79
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
