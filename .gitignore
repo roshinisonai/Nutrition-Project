@@ -1,0 +1,17 @@
+node_modules/
+Frontend/node_modules/
+Backend/node_modules/
+
+Frontend/dist/
+Backend/dist/
+coverage/
+
+.env
+.env.*
+!.env.example
+!Frontend/.env.example
+!Backend/.env.example
+
+*.log
+npm-debug.log*
+.DS_Store

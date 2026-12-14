@@ -1,9 +1,21 @@
 {
-  "dependencies": {
-    "bcryptjs": "^3.0.3",
-    "cors": "^2.8.6",
-    "express": "^5.2.1",
-    "mongoose": "^9.11.1",
-    "nodemon": "^3.1.14"
+  "name": "nutriagent-project",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm --prefix Frontend install && npm --prefix Backend install",
+    "dev:frontend": "npm --prefix Frontend run dev",
+    "dev:backend": "npm --prefix Backend run start:dev",
+    "build:frontend": "npm --prefix Frontend run build",
+    "build:backend": "npm --prefix Backend run build",
+    "test:backend": "npm --prefix Backend test",
+    "prisma:generate": "npm --prefix Backend run prisma:generate",
+    "prisma:migrate": "npm --prefix Backend run prisma:migrate",
+    "prisma:seed": "npm --prefix Backend run prisma:seed",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down -v"
+  },
+  "engines": {
+    "node": ">=20.0.0"
   }
 }
